@@ -19,8 +19,7 @@ let package = Package(
             name: "Extension",
             swiftSettings: [
                 .enableUpcomingFeature("ApproachableConcurrency"),
-            ],
+            ]
         ),
-
     ]
 )
