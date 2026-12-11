@@ -12,7 +12,7 @@ import SwiftUI
 /// 用于定义筛选选项的唯一标识、图标及显示内容
 public struct FilterOption: Identifiable {
     /// 筛选选项的唯一标识符
-    public var id: Int = .zero
+    public var id: Int
     ///
     /// 筛选选项对应的图标名称
     ///
@@ -20,6 +20,13 @@ public struct FilterOption: Identifiable {
     public var icon: String?
     /// 筛选选项的显示内容
     public var displayed: Text?
+
+    /// id 默认使用 .zero 占用
+    public init(_ id: Int = .zero, icon: String? = nil, displayed: Text? = nil) {
+        self.id = id
+        self.icon = icon
+        self.displayed = displayed
+    }
 }
 
 public extension FilterOption {

@@ -70,3 +70,8 @@ import Extension
 ```
 
 Each utility can be used independently through its corresponding API.
+
+### Filter
+
+#### Enum Filter
+```swift
